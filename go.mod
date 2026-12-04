@@ -1,3 +1,3 @@
-module github.com/PseudoResonance/traefikerrorreplace
+module github.com/bdk38/traefikerrorreplace
 
-go 1.23
+go 1.26

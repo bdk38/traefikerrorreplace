@@ -29,7 +29,7 @@ linters-settings:
         - "!$test"
         allow:
         - $gostd
-        - github.com/PseudoResonance/traefikerrorreplace
+        - github.com/bdk38/traefikerrorreplace
 
 linters:
   enable-all: true

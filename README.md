@@ -1,11 +1,11 @@
 # Status Code/Error Replacer
-[![Code Coverage](https://codecov.io/gh/PseudoResonance/traefikerrorreplace/branch/master/graph/badge.svg?token=QFGZS5QJSG)](https://codecov.io/gh/PseudoResonance/traefikerrorreplace)
-[![Code Analysis](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/codeqlAnalysis.yml/badge.svg)](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/codeqlAnalysis.yml)
-[![Codacy Security Scan](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/codacyAnalysis.yml/badge.svg)](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/codacyAnalysis.yml)
-[![Go Report Card](https://goreportcard.com/badge/github.com/PseudoResonance/traefikerrorreplace)](https://goreportcard.com/report/github.com/PseudoResonance/traefikerrorreplace)
-[![Build and Test Source](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/buildAndTest.yml/badge.svg)](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/buildAndTest.yml)
-[![Static Analysis](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/staticAnalysis.yml/badge.svg)](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/staticAnalysis.yml)
-[![Integration Test](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/prodTest.yml/badge.svg)](https://github.com/PseudoResonance/traefikerrorreplace/actions/workflows/prodTest.yml)
+[![Code Coverage](https://codecov.io/gh/bdk38/traefikerrorreplace/branch/master/graph/badge.svg?token=QFGZS5QJSG)](https://codecov.io/gh/bdk38/traefikerrorreplace)
+[![Code Analysis](https://github.com/bdk38/traefikerrorreplace/actions/workflows/codeqlAnalysis.yml/badge.svg)](https://github.com/bdk38/traefikerrorreplace/actions/workflows/codeqlAnalysis.yml)
+[![Codacy Security Scan](https://github.com/bdk38/traefikerrorreplace/actions/workflows/codacyAnalysis.yml/badge.svg)](https://github.com/bdk38/traefikerrorreplace/actions/workflows/codacyAnalysis.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/bdk38/traefikerrorreplace)](https://goreportcard.com/report/github.com/bdk38/traefikerrorreplace)
+[![Build and Test Source](https://github.com/bdk38/traefikerrorreplace/actions/workflows/buildAndTest.yml/badge.svg)](https://github.com/bdk38/traefikerrorreplace/actions/workflows/buildAndTest.yml)
+[![Static Analysis](https://github.com/bdk38/traefikerrorreplace/actions/workflows/staticAnalysis.yml/badge.svg)](https://github.com/bdk38/traefikerrorreplace/actions/workflows/staticAnalysis.yml)
+[![Integration Test](https://github.com/bdk38/traefikerrorreplace/actions/workflows/prodTest.yml/badge.svg)](https://github.com/bdk38/traefikerrorreplace/actions/workflows/prodTest.yml)
 
 Some apps become unhappy when they receive unexpected error codes, such as when Traefik can't find an available server.
 
@@ -29,8 +29,8 @@ Supported configurations per body
 experimental:
   plugins:
     traefikerrorreplace:
-      modulename: github.com/PseudoResonance/traefikerrorreplace
-      version: v1.0.1
+      modulename: github.com/bdk38/traefikerrorreplace
+      version: v1.0.2
 ```
 
 ### Plugin configuration
@@ -64,7 +64,7 @@ http:
 
 # Testing
 
-[https://github.com/PseudoResonance/traefikerrorreplace/tree/master/test](https://github.com/PseudoResonance/traefikerrorreplace/tree/master/test)
+[https://github.com/bdk38/traefikerrorreplace/tree/master/test](https://github.com/bdk38/traefikerrorreplace/tree/master/test)
 
 We have written the following tests in this repo:
 

@@ -1,6 +1,6 @@
 displayName: Status Code/Error Replacer
 type: middleware
-import: github.com/PseudoResonance/traefikerrorreplace
+import: github.com/bdk38/traefikerrorreplace
 
 summary: Filter and replace status codes to make buggy applications happy
 

@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	plugin "github.com/PseudoResonance/traefikerrorreplace"
+	plugin "github.com/bdk38/traefikerrorreplace"
 )
 
 func TestNew(t *testing.T) {
